@@ -41,7 +41,7 @@ ax.legend() # JUST THE LABELS
 ax.grid(alpha=0.3)
 
 # fig1.tight_layout()
-fig1.savefig("1_anatomy.png", dpi=150)
+fig1.savefig("plots/1_anatomy.png", dpi=150)
 
 # ------------------------------------------------------------------
 # 4. FIGURE 2 - the four core chart types in a 2x2 grid
@@ -78,7 +78,7 @@ axs[1, 1].set_title("scatter: Maths vs CS")
 
 fig2.suptitle("fig, axs = plt.subplots(2, 2)  ->  axs[row, col]")
 fig2.tight_layout()
-fig2.savefig("2_gallery.png", dpi=150)
+fig2.savefig("plots/2_gallery.png", dpi=150)
 
 print("Maths/CS correlation:", round(df["Maths"].corr(df["CS"]), 2))
 
